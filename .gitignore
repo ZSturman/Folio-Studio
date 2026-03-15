@@ -1,0 +1,22 @@
+.DS_Store
+**/.DS_Store
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / frontend build output
+node_modules/
+.next/
+
+# Xcode user and build metadata
+xcuserdata/
+**/xcuserdata/
+*.xcuserstate
+DerivedData/
+
+# Embedded repo metadata
+**/.git/

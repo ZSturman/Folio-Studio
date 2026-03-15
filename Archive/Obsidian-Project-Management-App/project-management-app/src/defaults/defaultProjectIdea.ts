@@ -1,0 +1,22 @@
+export const defaultProjectIdea: ProjectIdea = {
+    title: "New Idea",
+    type: "",
+    tags: [],
+    priority: 1,
+    status: "active",
+    children: [],
+    content: "New Idea for project",
+    createdAt: Date.now(),
+    modifiedAt: Date.now(),
+    lastSelected: Date.now(),
+    extraInfo: {
+      typeOfProject: "idea",
+      medium: "text",
+      userGenerated: true,
+      warning: false,
+      pathFound: true,
+    },
+    projectLocation: null,
+    fileLocation: null,
+    id: "defaultProjectIdea",
+  };

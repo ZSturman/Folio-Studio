@@ -1,0 +1,30 @@
+{
+  "resource_types": ["github","gitlab","overleaf","gdoc","gslide","pdf","markdown","video","audio","image","dataset","download","website","blog"],
+  "visibility": {"private":"Private","unlisted":"Unlisted","public":"Public","restricted":"Restricted"},
+  "common_status": ["idea","in_progress","on_hold","cancelled","needs_review","archived","needs_refactor","scrap_for_parts"],
+  "allowed_status": {
+    "Technology": ["idea","in_progress","on_hold","cancelled","needs_review","archived","needs_refactor","scrap_for_parts","prototype","alpha","beta","live","released_stable","maintenance","deprecated","end_of_life"],
+    "Creative": ["idea","in_progress","on_hold","cancelled","needs_review","archived","needs_refactor","scrap_for_parts","draft","editing","in_review","released_preview","published_provisional","released","definitive_edition","completed"],
+    "Expository": ["idea","in_progress","on_hold","cancelled","needs_review","archived","needs_refactor","scrap_for_parts","draft","submitted","preprint","under_review","published_provisional","final_published","living_document","completed"]
+  },
+  "prioritization": {
+    "project_types": ["creative_writing","research_paper","software_app","ai_model","content_video","maintenance","learning_experiment","other"],
+    "statuses": ["idea","scoping","blocked","ready","in_progress","done"],
+    "dimensions": ["impact","shareability","speed","enjoyment","learning","strategic_alignment","urgency","scope_clarity","resources_ready","unknowns","risk","burnout_risk"],
+    "base_weights": {"impact":1.0,"shareability":0.6,"speed":0.7,"enjoyment":0.6,"learning":0.5,"strategic_alignment":0.8,"urgency":0.9,"scope_clarity":0.7,"resources_ready":0.6},
+    "type_weight_overrides": {"creative_writing":{"enjoyment":0.9,"speed":0.5,"shareability":0.8},"research_paper":{"impact":1.2,"scope_clarity":0.9,"resources_ready":0.9},"software_app":{"impact":1.1,"speed":0.8,"scope_clarity":0.9},"ai_model":{"impact":1.2,"learning":0.7,"resources_ready":1.0}},
+    "penalties": {"unknowns":0.3,"burnout_risk":0.4,"risk":0.2},
+    "queue_sort": [{"key":"computed.ready","direction":"desc"},{"key":"computed.score","direction":"desc"},{"key":"dimensions.urgency","direction":"desc"},{"key":"dimensions.speed","direction":"desc"}],
+    "tiebreakers": ["deadline","est_days","dimensions.enjoyment"],
+    "readiness_rules": {"min_defined_scope":3,"max_unknowns":2,"resources_ready_floor":3}
+  },
+  "prioritization_domain_types": {"Technology":["software_app","hardware_build","system_integration","ai_model","maintenance","tooling","other"],"Creative":["creative_writing","short_form","scripted_piece","game","art_project","other"],"Expository":["research_paper","article","tutorial","report","whitepaper","other"]},
+  "domain_categories": {"Technology":["Software","Hardware","System"],"Creative":["Tiny","Short","Script","Game","Article","Other"],"Expository":["Article","Essay","Research","Report","Tutorial","WhitePaper"]},
+  "tech_mediums": ["Mobile","Desktop","Web","CLI","API","Module","Library","AR","VR"],
+  "hardware_mediums": ["Microcontroller","SingleBoardComputer","FPGA","PCB","Sensor","Actuator","Robotics","Wearable","IoTDevice","EmbeddedAppliance"],
+  "script_mediums": ["TV","Movie","Stage","Podcast","Radio","Animation","WebSeries","AudioDrama"],
+  "game_mediums": ["Mobile","Web","Desktop","Board","AR","VR","Card","Console"],
+  "creative_genres": ["Comedy","Horror","Drama","SciFi","Fantasy","Thriller","Romance","Mystery","Nonfiction","Action","Adventure"],
+  "expository_topics": ["Biology","Mathematics","Physics","Chemistry","ComputerScience","Engineering","Economics","History","Philosophy","Psychology","Sociology","PoliticalScience","Education","Law","Medicine","EnvironmentalScience","DataScience","Art","Literature"],
+  "field_descriptions": {"id":"Folder id (internal)","title":"Title","summary":"Summary","visibility":"Visibility","category":"Category","tech_category":"Technology category","tech_medium":"Technology medium","creative_genre":"Creative genre","expo_topic":"Expository topic","status":"Status","priority":"Prioritization","mvp":"Minimum Viable Product","todo":"Things left to do","estimate_soon_days":"Earliest estimate (days)","estimate_long_days":"Longest estimate (days)","have_resources":"Have required resources","have_skills":"Have required skills","tags":"Tags","resources":"Resources","thumbnail":"Thumbnail"}
+}

@@ -1,0 +1,111 @@
+{
+  "questions": [
+    {
+      "label": "What type of project do you have?",
+      "value": "typeOfProject",
+      "answers": [
+        {
+          "label": "Story",
+          "value": "story",
+          "actions": [
+            {
+              "create": ["OUTLINE.md"]
+            }
+          ],
+          "questions": [
+            {
+              "label": "For what medium?",
+              "value": "medium",
+              "answers": [
+                {
+                  "label": "Screenplay",
+                  "value": "screenplay",
+                  "actions": [{
+                    "create": ["CHARACTERS.md", "LOCATIONS.md"]
+                  }]
+                },
+                { "label": "Stage", "value": "stage" },
+                {
+                  "label": "Novel",
+                  "value": "novel",
+                  "actions": [{
+                    "create": [
+                      "TABLE_OF_CONTENTS.md",
+                      "CHARACTERS.md",
+                      "LOCATIONS.md"
+                    ]
+                  }]
+                },
+                {
+                  "label": "Short Story",
+                  "value": "short_story",
+                  "actions": [{ "create": ["CHARACTERS.md", "LOCATIONS.md"] }]
+                },
+                {
+                  "label": "Video Game",
+                  "value": "video_game",
+                  "actions": [{
+                    "create": [
+                      "CHARACTERS.md",
+                      "LOCATIONS.md",
+                      "GAMEPLAY_MECHANICS.md"
+                    ]
+                  }]
+                },
+                { "label": "Graphic Novel", "value": "graphic_novel" }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Utility",
+          "value": "utility",
+          "questions": [
+            {
+              "label": "For what medium?",
+              "value": "medium",
+              "answers": [
+                {
+                  "label": "Software",
+                  "value": "software",
+                  "actions": [{
+                    "create": ["SPECIFICATIONS.md", "USER_STORIES.md"]
+                  }]
+                },
+                {
+                  "label": "Hardware",
+                  "value": "hardware",
+                  "actions": [{
+                    "create": ["SPECIFICATIONS.md", "HARDWARE_DESIGN.md"]
+                  }]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Hypothesis/ Thought",
+          "value": "hypothesis_thought",
+          "actions": [{
+            "create": ["HYPOTHESIS.md"]
+          }],
+          "questions": [
+            {
+              "label": "For what medium?",
+              "value": "medium",
+              "answers": [
+                { "label": "Scientific Paper", "value": "scientific_paper" },
+                { "label": "Experiment", "value": "experiment" },
+                { "label": "Simulation", "value": "simulation" },
+                {
+                  "label": "Presentation",
+                  "value": "presentation"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
