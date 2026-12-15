@@ -56,3 +56,7 @@ If you want the shortest path, start with [Current/FolioStudio/README.md](Curren
 If you want the full story, read [docs/HISTORY.md](docs/HISTORY.md) and then use the README files in each branch as chapter cards for the surviving folders.
 
 If you are here for technical context more than narrative, the most useful branches are current Folio, PortfolioEditor, Portfolio Organizer, and the browser editor in the OPE family.
+
+## License
+
+The original code and documentation in this repository are released under the [MIT License](LICENSE). Third-party material keeps its own terms: npm, Cargo and Swift dependencies listed in the archived projects' lockfiles are installed separately under their own licenses, the default Tauri application icons in `Archive/Obsidian-Project-Management-App` come from the Tauri project template (MIT/Apache-2.0), and Apple product names and badges shown in reference screenshots are trademarks of Apple Inc.
